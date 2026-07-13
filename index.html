@@ -31,7 +31,7 @@
 <p>If you are signed in to iCloud, the app can sync your data across your own devices using Apple's CloudKit private database. This data is stored in your personal iCloud account, encrypted, and is accessible only to you — we cannot see, read or access it, and it is never stored on our servers. Sync is handled entirely by Apple under its own privacy terms. You can disable it at any time in your device's iCloud settings, and because it is your private database, no other user ever has access to it.</p>
 
 <h2>Online account (optional)</h2>
-<p>You can create an online account to share your level, ELO, achievements and match history with friends you accept, on iOS or Android. It is entirely optional — every other feature works without it.</p>
+<p>You can create an online account to share your level, ELO, achievements and match history with friends you accept, on iOS or Android. It is entirely optional — every other feature works without it. Creating it requires being at least 16 years old.</p>
 <p>What is stored if you create it: your username, display name, chosen avatar and title, ELO, XP, unlocked achievement ids, and matches you record against friends (result, date, opponent). Nothing else — no decks, no notes, no local history.</p>
 <p>Where: on our database hosted by Supabase in the European Union (Ireland), protected by row-level security — your profile is visible only to friends you have accepted. There is no public search or user directory; friends find each other only by exact username.</p>
 <p>Sign-in: with Apple (we request no scopes, so we never receive your name or email from Apple) or with an email one-time code. If you use email, it is stored only in the authentication system, is never visible to other users, and is used solely to send you sign-in codes (delivered through Brevo, our email processor). We never send marketing.</p>
@@ -50,7 +50,7 @@
 <p>QR verification and friend-sync work device-to-device, with no server. A code you display contains only the information needed for that action — for a match: the result, the date and your username; for a friend code: your public profile summary (username, display name, avatar, level, ELO and achievement count). It is shared only with whoever you choose to show it to, and only when you generate it.</p>
 
 <h2>Children</h2>
-<p>The app is suitable for a general audience and does not knowingly collect data from anyone.</p>
+<p>The app itself works offline, collects no data and is suitable for a general audience. The optional online account is restricted to users aged 16 or older, and we do not knowingly collect personal data from anyone under 16. If you believe a minor has created an account, contact us and we will delete it.</p>
 
 <h2>Your control</h2>
 <p>Because data lives on your device, deleting the app removes it from that device. If iCloud sync is enabled, you can also remove the app's data from iCloud in your device's iCloud settings. If you created the online account, you can delete it from Settings in the app; that removes everything we hold about you on our side.</p>
@@ -75,4 +75,44 @@
 <p>Ninguno por defecto. La app funciona completamente sin conexión y no recopila, vende ni comparte datos personales. No hay analíticas, ni publicidad, ni rastreadores de terceros. Si decides crear la cuenta online opcional, la sección siguiente describe exactamente qué se guarda.</p>
 
 <h2>Datos almacenados en tu dispositivo</h2>
-<p>Todo lo que creas —mazos, torneos, partidas, estad
+<p>Todo lo que creas —mazos, torneos, partidas, estadísticas, tu perfil, logros y las fotos que añadas— se guarda localmente en tu dispositivo mediante el almacenamiento de Apple. No se envía a nosotros ni a ningún servidor.</p>
+
+<h2>Sincronización con iCloud</h2>
+<p>Si has iniciado sesión en iCloud, la app puede sincronizar tus datos entre tus propios dispositivos mediante la base de datos privada de CloudKit de Apple. Esos datos se guardan en tu cuenta personal de iCloud, cifrados, y solo tú puedes acceder a ellos: nosotros no podemos verlos, leerlos ni acceder a ellos, y nunca se almacenan en nuestros servidores. La sincronización la gestiona íntegramente Apple según sus propios términos de privacidad. Puedes desactivarla cuando quieras desde los ajustes de iCloud de tu dispositivo y, al tratarse de tu base de datos privada, ningún otro usuario tiene acceso a ella.</p>
+
+<h2>Cuenta online (opcional)</h2>
+<p>Puedes crear una cuenta online para compartir tu nivel, ELO, logros e historial de partidas con los amigos que aceptes, tengan iOS o Android. Es totalmente opcional: el resto de la app funciona sin ella. Para crearla debes tener al menos 16 años.</p>
+<p>Qué se guarda si la creas: tu usuario, nombre visible, avatar y título elegidos, ELO, XP, ids de logros desbloqueados, y las partidas que registres contra amigos (resultado, fecha y rival). Nada más: ni mazos, ni notas, ni tu historial local.</p>
+<p>Dónde: en nuestra base de datos alojada por Supabase en la Unión Europea (Irlanda), protegida con seguridad a nivel de fila — tu perfil solo es visible para los amigos que hayas aceptado. No existe búsqueda pública ni directorio de usuarios: los amigos se encuentran solo por usuario exacto.</p>
+<p>Inicio de sesión: con Apple (no pedimos ningún permiso, así que nunca recibimos tu nombre ni tu email de Apple) o con un código de un solo uso por email. Si usas email, se guarda únicamente en el sistema de autenticación, nunca es visible para otros usuarios y se usa solo para enviarte códigos de acceso (a través de Brevo, nuestro procesador de correo). Nunca enviamos publicidad.</p>
+<p>Borrado: puedes eliminar tu cuenta online cuando quieras desde los Ajustes de la app. Eso borra tu perfil en la nube, tus amistades y tus partidas compartidas. Tus datos locales en el dispositivo nunca se ven afectados por la cuenta.</p>
+
+<h2>Compras</h2>
+<p>Las suscripciones las procesa Apple a través del App Store. Nunca vemos ni guardamos tus datos de pago. Apple gestiona el cobro, las renovaciones y las cancelaciones según sus propios términos.</p>
+
+<h2>Fotos</h2>
+<p>Si añades una foto (para una lista de mazo o el perfil), se guarda solo en tu dispositivo como parte de los datos de la app. No la subimos a ningún sitio.</p>
+
+<h2>Cámara</h2>
+<p>La cámara se usa únicamente para escanear el código QR de otro jugador (verificar el resultado de una partida o añadir un amigo). La imagen se procesa en directo en tu dispositivo para leer el código: no se toman ni se guardan ni se suben fotos o vídeo.</p>
+
+<h2>Compartir por QR</h2>
+<p>La verificación y el intercambio de amigos por QR funcionan de dispositivo a dispositivo, sin servidor. El código que muestras contiene solo lo necesario para esa acción: en una partida, el resultado, la fecha y tu usuario; en un código de amigo, el resumen público de tu perfil (usuario, nombre, avatar, nivel, ELO y número de logros). Solo se comparte con quien tú decidas mostrárselo, y solo cuando lo generas.</p>
+
+<h2>Menores</h2>
+<p>La app en sí funciona sin conexión, no recopila datos y es apta para el público general. La cuenta online opcional está restringida a mayores de 16 años, y no recopilamos de forma consciente datos personales de menores de 16. Si crees que un menor ha creado una cuenta, escríbenos y la eliminaremos.</p>
+
+<h2>Tu control</h2>
+<p>Como los datos residen en tu dispositivo, al borrar la app se eliminan de ese dispositivo. Si la sincronización con iCloud está activada, también puedes eliminar los datos de la app en iCloud desde los ajustes de iCloud de tu dispositivo. Si creaste la cuenta online, puedes eliminarla desde los Ajustes de la app; eso borra todo lo que guardamos de ti por nuestra parte.</p>
+
+<h2>Cambios</h2>
+<p>Podemos actualizar esta política; la fecha de "última actualización" cambiará en consecuencia.</p>
+
+<h2>Contacto</h2>
+<p>¿Dudas? Escribe a <a href="mailto:conquerorsupport@gmail.com">conquerorsupport@gmail.com</a>.</p>
+
+<h2>Aviso legal</h2>
+<p>Conqueror no está afiliada ni asociada a Bandai, Shueisha, Toei Animation ni Eiichiro Oda. Todo el material con derechos de autor relacionado con el One Piece Card Game pertenece a sus respectivos propietarios.</p>
+
+</body>
+</html>
